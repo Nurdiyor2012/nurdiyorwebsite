@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+   #vd{
+    display: none;
+    width: 100%;
+   }
+    #img{
+        width: 300px;
+    }
+    .dk{
+        width: 80%;
+        height: 60vh;
+        background-color: black;
+    }
+</style>
+<body>
+   <center>
+    <div class="tv">
+        <div class="dk">
+            <video id="vd" src="cs2_header.webm" controls></video>
+        </div>
+    </div>
+   </center>
+    <center>
+        <img id="img" src="download (17).png" alt="">
+    </center>
+    <script>
+        let tv = document.getElementById("tv")
+        let vd = document.getElementById("vd")
+        let dk = document.getElementById("dk")
+        let img = document.getElementById("img")
+      img.onclick = function(){
+        if(getComputedStyle(vd).display === "none"){
+            vd.style.display = "block";
+            dk.style.display = "none";
+        }
+        if (vd.paused) {
+            vd.play();
+        } else {
+            vd.pause();
+        }
+      }
+    </script>
+</body>
+</html>
